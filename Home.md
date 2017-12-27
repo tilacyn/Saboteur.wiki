@@ -1,4 +1,5 @@
-# _**Saboteur:**_
+# _**Saboteur**_
+_Seven for the dwarf-lords in their halls of stone_
 
 ## **Общие слова:**
 
